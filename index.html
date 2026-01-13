@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US100.LIVE | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0a0a0a',
+                        card: '#161616',
+                        primary: '#D81E28', 
+                        accent: '#0C2340',
+                        neon: '#39FF14',
+                        gold: '#FFD700'
+                    },
+                    fontFamily: {
+                        sans: ['Arial', 'sans-serif'],
+                        display: ['Impact', 'sans-serif'],
+                    },
+                    animation: {
+                        'shine': 'shine 20s infinite linear',
+                        'float': 'float 6s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        shine: { '0%': { transform: 'translateX(100%)' }, '100%': { transform: 'translateX(-100%)' } },
+                        float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-15px)' } }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white min-h-screen flex flex-col font-sans">
+
+    <header class="bg-black/95 border-b-2 border-neutral-800 sticky top-0 z-50 backdrop-blur-sm shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="us100-logo-removebg-preview.png" alt="US100" class="h-16 w-auto drop-shadow-lg transition-transform group-hover:scale-105" onerror="this.style.display='none'">
+                <span class="text-2xl font-black italic tracking-tighter" id="logo-text" style="display:none">US100<span class="text-primary">.LIVE</span></span>
+            </a>
+            <nav class="hidden md:flex gap-8 font-bold text-sm text-neutral-400 items-center">
+                <a href="index.html" class="text-white border-b-2 border-primary pb-1">HOME</a>
+                <a href="pages/drivers.html" class="hover:text-white transition-colors">DRIVERS</a>
+                <a href="pages/schedule.html" class="hover:text-white transition-colors">SCHEDULE</a>
+                <a href="pages/standings.html" class="hover:text-white transition-colors">STANDINGS</a>
+		<a href="pages/about.html" class="hover:text-white transition-colors">ABOUT</a>
+            </nav>
+            <a href="pages/schedule.html" class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold italic hover:bg-red-700 transition shadow-lg shadow-red-900/50 flex items-center gap-2">
+                <span class="w-2 h-2 bg-white rounded-full animate-pulse"></span> WATCH NOW
+            </a>
+        </div>
+    </header>
+
+    <div class="relative h-[85vh] w-full overflow-hidden flex items-center justify-center">
+        <div class="absolute inset-0 bg-[url('index-header-bg.jpg')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-dark via-black/60 to-transparent"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-10">
+            <h1 class="text-6xl md:text-8xl font-display italic uppercase tracking-tighter drop-shadow-2xl mb-4">
+                THE US<span class="text-primary">100</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-bold uppercase tracking-widest text-neutral-300 mb-8">
+                100 Drivers. 50 Laps. 1 Champion.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="pages/schedule.html" class="bg-primary text-white text-lg font-black italic uppercase px-10 py-4 rounded hover:bg-red-700 transition shadow-xl shadow-red-600/20">
+                    WATCH NOW
+                </a>
+                <a href="pages/drivers.html" class="bg-transparent border-2 border-white text-white text-lg font-black italic uppercase px-10 py-4 rounded hover:bg-white hover:text-black transition">
+                    VIEW DRIVERS
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-accent border-y border-neutral-700 overflow-hidden py-2 relative z-20">
+        <div class="whitespace-nowrap animate-shine flex gap-8">
+            <span class="mx-4 font-mono text-sm font-bold text-white">🔴 LIVE: NO RACE UNDERWAY</span>
+            <span class="mx-4 font-mono text-sm font-bold text-neutral-400">///</span>
+            <span class="mx-4 font-mono text-sm font-bold text-white">NEXT UP: DAYTONA 50 </span>
+            <span class="mx-4 font-mono text-sm font-bold text-neutral-400">///</span>
+            <span class="mx-4 font-mono text-sm font-bold text-white">CHAMPIONSHIP PURSE: $5,000,000</span>
+            <span class="mx-4 font-mono text-sm font-bold text-neutral-400">///</span>
+            <span class="mx-4 font-mono text-sm font-bold text-white">FAVORITED DRIVER: KAI NAKAMURA</span>
+        </div>
+    </div>
+
+    <section class="py-24 bg-neutral-900 border-b border-neutral-800 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-16">
+            
+            <div class="md:w-1/2 text-left z-10">
+                <div class="inline-block bg-black/50 border border-neutral-700 px-3 py-1 rounded mb-4">
+                    <span class="text-primary font-bold text-xs tracking-widest uppercase">The Grand Prize</span>
+                </div>
+                <h3 class="text-5xl md:text-6xl font-display italic uppercase mb-6 leading-none">The Centennial <span class="text-gold">Shield</span></h3>
+                <p class="text-neutral-400 text-lg mb-8 leading-relaxed">
+                    Forged from brushed titanium and plated in 24k gold, the Centennial Shield is more than a trophy—it is a monument to American speed. It awaits the driver who can conquer 12 distinct tracks across the nation.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-black/40 p-6 rounded-lg border-l-4 border-gold">
+                        <span class="block text-3xl font-black text-white">$5,000,000</span>
+                        <span class="text-xs text-neutral-500 uppercase font-bold tracking-wider">Total Purse</span>
+                    </div>
+                    <div class="bg-black/40 p-6 rounded-lg border-l-4 border-neutral-600">
+                        <span class="block text-3xl font-black text-white">45 LBS</span>
+                        <span class="text-xs text-neutral-500 uppercase font-bold tracking-wider">Solid Titanium</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center relative">
+                 <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-gold/10 rounded-full blur-3xl"></div>
+                 
+                 <div class="relative w-full max-w-lg animate-float">
+                    <img src="trophy.png" alt="The Centennial Shield Trophy" class="w-full h-auto drop-shadow-2xl filter brightness-110 contrast-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-neutral-800 py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <img src="us100-logo-removebg-preview.png" class="h-12 mx-auto mb-4 opacity-50 grayscale hover:grayscale-0 transition duration-500" onerror="this.style.display='none'">
+            <p class="text-neutral-500 text-sm">© 2026 US100 State Stock Series.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
